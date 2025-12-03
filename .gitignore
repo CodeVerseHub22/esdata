@@ -1,0 +1,11 @@
+# File CSV troppo grandi
+listings.csv
+reviews.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+.jupyter/
+
+# Python
+__pycache__/
+*.pyc
